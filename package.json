@@ -1,0 +1,11 @@
+{
+  "name": "youtube-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "bin": {
+    "ytdl": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
